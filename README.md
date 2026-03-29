@@ -2,7 +2,14 @@
 
 A macOS desktop pet for OpenClaw workflows — an orc that reacts to Claude Code/OpenClaw events with sprite animations. Built on Electron + Three.js.
 
+Based on the original project: `PeonPing/peon-pet` (`https://github.com/PeonPing/peon-pet`).
+
 Sits in the bottom-left corner of your screen, floats over all windows, and ignores mouse clicks (hover for tooltips).
+
+## Asset notice
+
+This repository intentionally does **not** include `.png` assets.
+Please provide your own PNG assets (for example under `renderer/assets` and any other expected sprite folders) before running asset-dependent flows.
 
 ## Requirements
 
