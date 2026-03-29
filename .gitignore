@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.log
+# Raw generation artifacts (intermediate files from sprite/image generation)
+2026-*-*-*.png
+
+# Scratch planning docs (AI-generated session artifacts)
+docs/plans/
+
+*.DS_Store
+
+# Local assistant/session artifacts
+.specstory/
+.vscode/
+
+# Local preview/export scratch files
+renderer/assets/openclaw-demo-preview.png
+*_Generated_Image_*.png
+22b82dc*.png
+borders.png
+最新台灯.png

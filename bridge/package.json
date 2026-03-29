@@ -1,0 +1,10 @@
+{
+  "name": "peon-pet-bridge",
+  "version": "1.0.0",
+  "description": "OpenClaw session bridge for peon-pet",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
